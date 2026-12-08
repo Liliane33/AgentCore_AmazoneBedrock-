@@ -1,0 +1,9 @@
+bedrock-agentcore
+langchain
+langchain-core
+langchain-groq
+langgraph-checkpoint-aws
+rank-bm25
+python-dotenv
+typing-extensions
+aws-opentelemetry-distro
